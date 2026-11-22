@@ -62,6 +62,18 @@ differences between MuJoCo versions. Without the unzipped `logs.zip` or
 `--logs logs.zip --review-panels panels.zip` reads both archives without
 unzipping them.
 
+The main results are stored under these keys:
+
+| Result | Paper | Value | Key |
+| --- | --- | --- | --- |
+| Spearman ρ between the rankings after Reset-free and Strict training | Table 2 | 0.21 [−0.02, 0.40] | `rank.rho3.rf_str.all100` |
+| The same ρ if seed noise were the only difference | Table 2 | 0.89 [0.84, 0.92] | `rank.noise_ref.rf_str.all100` |
+| Per-step reward kept after Reset-free training, relative to Standard, Floor and VT | Table 1 | 0.55 and 0.84 | `fam.ret.rf_len.{floor,vt}.all100` |
+| ρ between SAC and PPO per-body Strict to Reset-free ratios (23 bodies) | Section 4.5 | 0.75 [0.41, 0.93] | `sac.cross_rho` |
+| Smallest retention of the bodies chosen by their worst protocol, in sample (%) | Table 3 | 91.4 to 92.8 | `sel.in.min3.worst.k{5,10,20}.all100` |
+
+Brackets are 95% bootstrap intervals over bodies.
+
 The script also re-runs the zero-action MuJoCo rollouts of all 100 bodies
 from the XML files. `--no-physics` skips them, and without the XML files the
 duplicate-file check is skipped as well. The `.md` output also compares 414
