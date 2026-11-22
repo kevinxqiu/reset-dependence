@@ -4,6 +4,7 @@
 [![Project Page](https://img.shields.io/badge/Project-Page-0f9d58.svg)](https://reset-dependence.github.io/)
 [![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-orange.svg)](https://openreview.net/forum?id=w3aoxSAAcH)
 [![Run records](https://img.shields.io/badge/Run%20records-v1.1.2-6f42c1.svg)](https://github.com/kevinxqiu/reset-dependence/releases/tag/v1.1.2)
+[![CI](https://github.com/kevinxqiu/reset-dependence/actions/workflows/ci.yml/badge.svg)](https://github.com/kevinxqiu/reset-dependence/actions/workflows/ci.yml)
 [![Code: MIT](https://img.shields.io/badge/Code-MIT-green.svg)](LICENSE)
 [![Data: CC BY 4.0](https://img.shields.io/badge/Data-CC%20BY%204.0-lightgrey.svg)](dataset/README.md)
 [![Python 3.10 to 3.14](https://img.shields.io/badge/Python-3.10%20to%203.14-blue.svg)](requirements-analysis.txt)
