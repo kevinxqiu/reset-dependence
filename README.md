@@ -1,6 +1,6 @@
 # Reset Dependence Is Embodied: Training Protocol Changes Which Morphologies Appear Optimal
 
-[![Paper](https://img.shields.io/badge/Paper-PDF-b31b1b.svg)](https://reset-dependence.github.io/paper.pdf)
+[![arXiv](https://img.shields.io/badge/arXiv-2611.29518-b31b1b.svg)](https://arxiv.org/abs/2611.29518)
 [![Project Page](https://img.shields.io/badge/Project-Page-0f9d58.svg)](https://reset-dependence.github.io/)
 [![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-orange.svg)](https://openreview.net/forum?id=w3aoxSAAcH)
 [![Run records](https://img.shields.io/badge/Run%20records-v1.1.2-6f42c1.svg)](https://github.com/kevinxqiu/reset-dependence/releases/tag/v1.1.2)
